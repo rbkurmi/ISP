@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.rebeka.isprealitytest'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.rebeka.isprealitytest'
+        minSdk 23
+        targetSdk 30
+        versionCode 1
+        versionName '1.0'
+    }
+}
